@@ -13,17 +13,14 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='codespace',
+    maintainer='sinclair',
     maintainer_email='sinclairifeanyi16@gmail.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
-    extras_require={
-        'test': [
-            'pytest',
-        ],
-    },
+    description='ROS2 Publisher Subscriber Demo',
+    license='Apache-2.0',
     entry_points={
         'console_scripts': [
+            'talker = my_robot_pkg.talker:main',
+            'listener = my_robot_pkg.listener:main',
         ],
     },
 )
